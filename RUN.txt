@@ -1,0 +1,6 @@
+COMPILAR 
+
+C:\msys64\mingw64\bin\g++ main.cpp -o programa.exe
+
+EJECUTAR !!!!!
+

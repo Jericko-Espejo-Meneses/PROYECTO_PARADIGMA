@@ -1,0 +1,1 @@
+runghc CODIGO_HASKELL/logica.hs
